@@ -1,0 +1,158 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+html {
+    font-size: 62.5%; /* 1rem = 10px */
+    scroll-behavior: smooth;
+}
+:root{
+
+    --primary-base: #339af0;
+    --primary-tint: #d0ebff;
+    --primary-shade: #1c7ed6;
+
+    --secondary-base: #9775fa;
+    --secondary-tint: #e5dbff;
+    --secondary-shade: #7048e8;
+
+    --tertiary-base: #ff922b;
+    --tertiary-tint: #f1f3f5;
+    --tertiary-shade: #f76707;
+
+    --grey-base: #495057;
+    --grey-tint: #f1f3f5;
+    --grey-shade: #212529;
+    
+    --navy-blue: #000080;
+
+    --black: #000;
+    --white: #fff;
+
+    /* Blue */
+    --blue-tint: #3d8bfd;
+    --blue: #0d6efd;
+    --blue-shade: #0a58ca;
+
+    /* Indigo */
+    --indigo-tint: #843ff4;
+    --indigo: #6610f2;
+    --indigo-shade: #510cc1;
+
+    /* Purple */
+    --purple-tint: #8b67cd;
+    --purple: #6f42c1;
+    --purple-shade: #58349a;
+
+    /* Gray */
+    --gray-tint: #bdc3ca;
+    --gray: #adb5bd;
+    --gray-shade: #8a9097;
+
+    /* Green */
+    --green-tint: #479f76;
+    --green: #198754;
+    --green-shade: #146c43;
+
+    /* Teal */
+    --teal-tint: #4cd3ab;
+    --teal: #20c997;
+    --teal-shade: #19a078;
+
+    /* Pink */
+    --pink-tint: #de5b9c;
+    --pink: #d63384;
+    --pink-shade: #ab2869;
+
+    /* Red */
+    --red-tint: #e35d6a;
+    --red: #dc3545;
+    --red-shade: #b02a37;
+
+    /* Orange */
+    --orange-tint: #fd9743;
+    --orange: #fd7e14;
+    --orange-shade: #ca6410;
+
+    /* Yellow */
+    --yellow-tint: #ffcd38;
+    --yellow: #ffc107;
+    --yellow-shade: #cc9a05;
+
+    /* Cyan */
+    --cyan-tint: #3dd4f3;
+    --cyan: #0dcaf0;
+    --cyan-shade: #0aa1c0;
+
+    /* Font Sizes */
+    --fs-xs: 1.0rem;    /* 10px */
+    --fs-sm: 1.2rem;    /* 12px */
+    --fs-md: 1.5rem;    /* 15px */
+    --fs-lg: 2.0rem;    /* 20px */
+    --fs-xl: 2.5rem;    /* 25px */
+    --fs-xxl: 3.0rem;   /* 30px */
+    --fs-huge: 4.0rem;  /* 40px */
+
+    /* Headings */
+    --fs-h1: 4.0rem;    /* 40px - Page Title */
+    --fs-h2: 3.2rem;    /* 32px - Section Headings */
+    --fs-h3: 2.4rem;    /* 24px - Sub-sections */
+    --fs-h4: 2.0rem;    /* 20px - Small Headings */
+    --fs-p: 1.6rem;     /* 16px - Standard Paragraph (Best for readability) */
+
+    /* Spacing Scale */
+    --sp-1: 0.5rem;     /* 5px */
+    --sp-2: 1.0rem;     /* 10px */
+    --sp-3: 1.5rem;     /* 15px */
+    --sp-4: 2.0rem;     /* 20px */
+    --sp-5: 3.0rem;     /* 30px */
+    --sp-6: 4.0rem;     /* 40px */
+    --sp-7: 5.0rem;     /* 50px */
+
+    /* Shadows - Scaled with rem */
+    --shadow-light: 0 0.5rem 1.0rem rgba(0, 0, 0, 0.1);
+    --shadow-heavy: 0 1.0rem 2.0rem rgba(0, 0, 0, 0.2);
+
+    /* Font Weights */
+    --fw-light: 300;
+    --fw-normal: 400;
+    --fw-medium: 500;
+    --fw-semibold: 600;
+    --fw-bold: 700;
+    --fw-black: 900;
+
+    /* Box Shadows */
+    --shadow-sm: 0 1px 2px 0 rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+    --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    --shadow-xl: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+    --shadow-inner: inset 0 2px 4px 0 rgba(0, 0, 0, 0.06);
+}
+.faculty{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 1rem 3rem;
+}
+.btn{
+    font-size: 1.5rem;
+    padding: 1rem 2rem;
+    font-weight: var(--fw-semibold);
+}
+.subject-list-heading{
+    text-align: center;
+    background-color: var(--navy-blue);
+    color: var(--white);
+    padding: 1rem 0;
+}
+.subjectList{
+    display: grid;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+    margin-top: 2rem;
+}
+.subject-btn{
+    text-decoration: none;
+}
